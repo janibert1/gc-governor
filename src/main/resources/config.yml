@@ -1,0 +1,5 @@
+# IP of the gc-governor daemon (host machine).
+# If running inside Docker (e.g. Pterodactyl), use the Docker bridge gateway IP
+# instead of 127.0.0.1 — find it with: docker inspect <container> | grep Gateway
+daemon-host: "172.18.0.1"
+daemon-port: 7878

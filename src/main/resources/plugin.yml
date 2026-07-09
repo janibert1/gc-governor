@@ -1,0 +1,6 @@
+name: GCGovernor
+version: 1.0
+main: nl.jdries.gcgovernor.GCGovernor
+api-version: "26.1.2"
+description: Boosts CPU frequency during GC pauses via a host-side daemon
+authors: [jan]
